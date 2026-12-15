@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>AcaciaEditorChecks</AssemblyName>
+    <Game>../../../..</Game>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(Game)/BepInEx/core/BepInEx.dll;$(Game)/BepInEx/core/0Harmony.dll;$(Game)/Silverpine_Data/Managed/Assembly-CSharp.dll;$(Game)/Silverpine_Data/Managed/UnityEngine.dll;$(Game)/Silverpine_Data/Managed/UnityEngine.CoreModule.dll;$(Game)/Silverpine_Data/Managed/UnityEngine.UI.dll;$(Game)/Silverpine_Data/Managed/UnityEngine.UIModule.dll;$(Game)/Silverpine_Data/Managed/Unity.TextMeshPro.dll" Private="false" />
+  </ItemGroup>
+</Project>

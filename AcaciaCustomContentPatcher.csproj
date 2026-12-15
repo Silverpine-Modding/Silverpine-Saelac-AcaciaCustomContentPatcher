@@ -2,10 +2,12 @@
   <PropertyGroup>
     <TargetFramework>netstandard2.0</TargetFramework>
     <AssemblyName>AcaciaCustomContentPatcher</AssemblyName>
-    <Version>1.0.0</Version>
+    <Version>1.1.0</Version>
+    <LangVersion>latest</LangVersion>
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="Tests\**\*.cs" />
     <Reference Include="Mono.Cecil">
       <HintPath>..\..\BepInEx\core\Mono.Cecil.dll</HintPath>
       <Private>false</Private>
